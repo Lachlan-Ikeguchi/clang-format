@@ -5,7 +5,7 @@ UseTab: Never
 BreakBeforeBraces: Allman
 AllowShortIfStatementsOnASingleLine: false
 IndentCaseLabels: true
-ColumnLimit: 80
+ColumnLimit: 120
 AccessModifierOffset: -4
 NamespaceIndentation: All
 FixNamespaceComments: true
